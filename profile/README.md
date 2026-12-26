@@ -4,7 +4,11 @@ ASI SI — Superintelligence Index: tracking progress towards artificial superin
 
 ## Links
 
-- Website / social hub: https://aki1k.com/social
+- Website: https://aki1k.com
+- Social hub: https://aki1k.com/social
+- Facebook: https://www.facebook.com/Superintelligence.Index
+- Instagram: https://www.instagram.com/superintelligence_index
+- YouTube: https://www.youtube.com/@ASIPlatform
 - SI-50: https://aki1k.com/si-50
 - SI-25: https://aki1k.com/si-25
 - AI Tools for Students: https://aki1k.com/ai-for-students/tools
